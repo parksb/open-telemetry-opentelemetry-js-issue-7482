@@ -1,0 +1,12 @@
+{
+  "name": "open-telemetry-opentelemetry-js-issue",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "@opentelemetry/api": "1.10.0",
+    "@opentelemetry/instrumentation-fetch": "0.302.0",
+    "@opentelemetry/sdk-trace": "3.1.2"
+  }
+}
